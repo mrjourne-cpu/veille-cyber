@@ -1,76 +1,10 @@
 {
-  "genere_le": "2026-11-30T19:45:05.819197+00:00",
+  "genere_le": "2026-12-02T03:38:44.555738+00:00",
   "fenetre_jours": 3,
   "sources": {
     "cert_fr_avis": {
       "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
       "entrees": [
-        {
-          "titre": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans SolarWinds Serv-U. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF)."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-          "date": "2026-11-27T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données."
-        },
         {
           "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
@@ -106,6 +40,36 @@
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
           "date": "2026-11-30T00:00:00+00:00",
           "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS)."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Vulnérabilité dans Samba (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité."
         }
       ]
     },
@@ -128,6 +92,29 @@
     "fuites_infos": {
       "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
       "lignes_recentes": [
+        "- `2026-12-02 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f5155e1f9207e2cb → 1cd403b1e544eacc)",
+        "- `2026-12-02` — **Pharmacie Rolland** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Holly Party** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Famille de Dingue** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Biotyfull Box** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Numérian** (fiche du 2026-11-14) · **entrée ajoutée**",
+        "- `2026-12-01` — **SOS Oxygène** (fiche du 2026-11-28) · **entrée ajoutée**",
+        "- `2026-12-01` — **Le Monde de l'Observation** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Gold Nord** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Socram Banque** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Smile** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Racines** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **MG International** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-12-01` — **Crystal** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-12-01` — **COM Network** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Antibes** (fiche du 2026-11-18) · **entrée ajoutée**",
+        "- `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Description publique réécrite — texte non reproduit (empreinte e097d7c13da30b50 → 561dd30fa83ed717)",
+        "- `2026-12-01` — **Abokine** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **MaxOutil** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-11-30` — **Kubii** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-11-30` — **GRETA CFA Hôtellerie Restauration Alimentation** (fiche du 2026-11-29) · **entrée ajoutée**",
+        "- `2026-11-30` — **Bouillettes Pas Cher** (fiche du 2026-11-29) · **entrée ajoutée**",
         "- `2026-11-30` — **CHU de Bordeaux** (fiche du 2026-11-30) · **entrée ajoutée**",
         "- `2026-11-30 (constaté)` — **Pagès** (fiche du 2026-11-27) · Description publique réécrite — texte non reproduit (empreinte 4029054157fc37e7 → 84eb78a29a729660)",
         "- `2026-11-30` — **Eurexpo Lyon** (fiche du 2026-11-30) · **entrée ajoutée**",
@@ -140,25 +127,7 @@
         "- `2026-11-29` — **Bébé 9** (fiche du 2026-11-28) · **entrée ajoutée**",
         "- `2026-11-29` — **lePERMISLIBRE** (fiche du 2026-11-29) · **entrée ajoutée**",
         "- `2026-11-29` — **Robotis.fr** (fiche du 2026-11-28) · **entrée ajoutée**",
-        "- `2026-11-29` — **CominGaïa** (fiche du 2026-11-28) · **entrée ajoutée**",
-        "- `2026-11-28` — **MEETT** (fiche du 2026-11-28) · **entrée ajoutée**",
-        "- `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Statut : Revendiquée → Confirmée",
-        "- `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Description publique réécrite — texte non reproduit (empreinte c83fcc7c6c2e89a3 → b0b52df6c351f97a)",
-        "- `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Nature des données : ajouté Documents",
-        "- `2026-11-28` — **ParuVendu** (fiche du 2026-11-28) · **entrée ajoutée**",
-        "- `2026-11-28 (constaté)` — **Softway Medical** (fiche du 2026-11-08) · Description publique réécrite — texte non reproduit (empreinte d1db7d277cc13d67 → 0147b0d6ad849bd3)",
-        "- `2026-11-28` — **Softway Medical** (fiche du 2026-11-08) · Volume concerné : (vide) → 11 000 000",
-        "- `2026-11-28` — **Softway Medical** (fiche du 2026-11-08) · Description publique réécrite — texte non reproduit (empreinte 2eea4e83b3b45f4c → d1db7d277cc13d67)",
-        "- `2026-11-27 (constaté)` — **Pixartprinting** (fiche du 2026-07-07) · Statut : Revendiquée → Confirmée",
-        "- `2026-11-27 (constaté)` — **Pixartprinting** (fiche du 2026-07-07) · Description publique réécrite — texte non reproduit (empreinte 89babd8022ba7f26 → ffacc4a5f3b26d3e)",
-        "- `2026-11-27 (constaté)` — **Pagès** (fiche du 2026-11-27) · Description publique réécrite — texte non reproduit (empreinte a5c0f630fc8072c4 → 4029054157fc37e7)",
-        "- `2026-11-27 (constaté)` — **GeoNat'îdF** (fiche du 2026-09-25) · Statut : Revendiquée → Confirmée",
-        "- `2026-11-27 (constaté)` — **GeoNat'îdF** (fiche du 2026-09-25) · Description publique réécrite — texte non reproduit (empreinte 6f42c9bed4bc451a → f8cadc81d9f6476e)",
-        "- `2026-11-27` — **Gold Union** (fiche du 2026-04-02) · Site de l'entité : https://gold-union.com/fr → https://goldunion.fr/",
-        "- `2026-11-27` — **StoragePal** (fiche du 2026-11-26) · **entrée ajoutée**",
-        "- `2026-11-27` — **Pagès** (fiche du 2026-11-27) · **entrée ajoutée**",
-        "- `2026-11-27` — **Offi** (fiche du 2026-11-26) · **entrée ajoutée**",
-        "- `2026-11-27` — **Buffalo Grill** (fiche du 2026-11-26) · **entrée ajoutée**"
+        "- `2026-11-29` — **CominGaïa** (fiche du 2026-11-28) · **entrée ajoutée**"
       ]
     }
   },
