@@ -1,0 +1,189 @@
+{
+  "genere_le": "2026-12-03T08:19:11.347324+00:00",
+  "fenetre_jours": 3,
+  "sources": {
+    "cert_fr_avis": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "entrees": [
+        {
+          "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+          "date": "2026-11-30T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS)."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Vulnérabilité dans Samba (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+          "date": "2026-12-01T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        }
+      ]
+    },
+    "cert_fr_alertes": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "entrees": [
+        {
+          "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+          "date": "2026-12-02T00:00:00+00:00",
+          "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La..."
+        }
+      ]
+    },
+    "cert_fr_cti": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "entrees": []
+    },
+    "anssi_actualites": {
+      "flux_utilise": "listing HTML (repli, flux RSS indisponible)",
+      "entrees": []
+    },
+    "cert_eu": {
+      "flux_utilise": null,
+      "entrees": []
+    },
+    "fuites_infos": {
+      "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
+      "lignes_recentes": [
+        "- `2026-12-03 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 1cd403b1e544eacc → dca45162319e1881)",
+        "- `2026-12-03` — **Naoli** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-03` — **L'Opcommerce** (fiche du 2026-11-26) · **entrée ajoutée**",
+        "- `2026-12-02` — **MaCompta.fr** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Espace Produits Bio** (fiche du 2026-12-02) · **entrée ajoutée**",
+        "- `2026-12-02` — **pCloud Pass** (fiche du 2026-11-27) · **entrée ajoutée**",
+        "- `2026-12-02` — **Constructys** (fiche du 2026-11-27) · **entrée ajoutée**",
+        "- `2026-12-02` — **ClubVET Shop** (fiche du 2026-12-02) · **entrée ajoutée**",
+        "- `2026-12-02` — **BRED Banque Populaire** (fiche du 2026-12-02) · **entrée ajoutée**",
+        "- `2026-12-02 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f5155e1f9207e2cb → 1cd403b1e544eacc)",
+        "- `2026-12-02` — **Pharmacie Rolland** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Holly Party** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Famille de Dingue** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Biotyfull Box** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-02` — **Numérian** (fiche du 2026-11-14) · **entrée ajoutée**",
+        "- `2026-12-01` — **SOS Oxygène** (fiche du 2026-11-28) · **entrée ajoutée**",
+        "- `2026-12-01` — **Le Monde de l'Observation** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Gold Nord** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Socram Banque** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Smile** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Racines** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **MG International** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-12-01` — **Crystal** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-12-01` — **COM Network** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **Antibes** (fiche du 2026-11-18) · **entrée ajoutée**",
+        "- `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Description publique réécrite — texte non reproduit (empreinte e097d7c13da30b50 → 561dd30fa83ed717)",
+        "- `2026-12-01` — **Abokine** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-12-01` — **MaxOutil** (fiche du 2026-12-01) · **entrée ajoutée**",
+        "- `2026-11-30` — **Kubii** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-11-30` — **GRETA CFA Hôtellerie Restauration Alimentation** (fiche du 2026-11-29) · **entrée ajoutée**",
+        "- `2026-11-30` — **Bouillettes Pas Cher** (fiche du 2026-11-29) · **entrée ajoutée**",
+        "- `2026-11-30` — **CHU de Bordeaux** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-11-30 (constaté)` — **Pagès** (fiche du 2026-11-27) · Description publique réécrite — texte non reproduit (empreinte 4029054157fc37e7 → 84eb78a29a729660)",
+        "- `2026-11-30` — **Eurexpo Lyon** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-11-30` — **Entoria** (fiche du 2026-11-30) · **entrée ajoutée**",
+        "- `2026-11-30` — **Arobases** (fiche du 2026-11-29) · **entrée ajoutée**",
+        "- `2026-11-30` — **Comité Champagne** (fiche du 2026-11-30) · **entrée ajoutée**"
+      ]
+    }
+  },
+  "erreurs": [
+    "anssi_actualites: aucune entrée récupérée",
+    "cert_eu: flux non trouvé — vérifier l'URL manuellement, source à faible priorité"
+  ]
+}
