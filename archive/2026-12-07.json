@@ -1,0 +1,188 @@
+{
+  "genere_le": "2026-12-07T20:15:44.223733+00:00",
+  "fenetre_jours": 3,
+  "sources": {
+    "cert_fr_avis": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "entrees": [
+        {
+          "titre": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF)."
+        },
+        {
+          "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+          "date": "2026-12-04T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+          "date": "2026-12-07T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+          "date": "2026-12-07T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+          "date": "2026-12-07T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+          "date": "2026-12-07T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est..."
+        }
+      ]
+    },
+    "cert_fr_alertes": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "entrees": [
+        {
+          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+          "date": "2026-12-07T00:00:00+00:00",
+          "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique..."
+        }
+      ]
+    },
+    "cert_fr_cti": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "entrees": []
+    },
+    "anssi_actualites": {
+      "flux_utilise": "listing HTML (repli, flux RSS indisponible)",
+      "entrees": []
+    },
+    "cert_eu": {
+      "flux_utilise": null,
+      "entrees": []
+    },
+    "fuites_infos": {
+      "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
+      "lignes_recentes": [
+        "- `2026-12-07` — **Change Vivienne** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1e091dab637bbc3f → 76e70148c77517b0)",
+        "- `2026-12-07` — **FC Lorient** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07` — **Mégalis Bretagne** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 74ce72af452eb0ae → 0099c26d04856b18)",
+        "- `2026-12-07` — **Couleur Tropiques** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07` — **Oxatis** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-07` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Volume concerné : (vide) → 815 000",
+        "- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Description publique réécrite — texte non reproduit (empreinte b917625d48abc1ec → ce9478693556ae61)",
+        "- `2026-12-06` — **Ma Cave à Vin** (fiche du 2026-12-06) · **entrée ajoutée**",
+        "- `2026-12-06` — **Educagri** (fiche du 2026-12-06) · **entrée ajoutée**",
+        "- `2026-12-06 (constaté)` — **WeHunt** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche WeHunt du 26 novembre 2026, publiée le 6 décembre 2026 puis retirée le jour même par choix éditorial : l'incident, annoncé par l'éditeur suédois de l'application de chasse, concerne des utilisateurs situés en Suède, en Finlande et en Norvège, sans lien établi avec la France. Rien n'y était faux ; la fiche et son article sont retirés du catalogue.)",
+        "- `2026-12-06` — **WeHunt** (fiche du 2026-11-26) · **entrée ajoutée**",
+        "- `2026-12-06` — **Avatacar** (fiche du 2026-12-06) · **entrée ajoutée**",
+        "- `2026-12-06 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 5baf0134fdb80254 → ebcb834c2057fe02)",
+        "- `2026-12-06` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f6e15baaeca980a8 → 74ce72af452eb0ae)",
+        "- `2026-12-06` — **Les Produits Naturels** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-06` — **D-Edge** (fiche du 2026-11-26) · **entrée ajoutée**",
+        "- `2026-12-06` — **D-Edge** (fiche du 2026-11-21) · **entrée ajoutée**",
+        "- `2026-12-06` — **123-Magnet** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte dca45162319e1881 → f6e15baaeca980a8)",
+        "- `2026-12-05` — **Un Jour Un Homme** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **Toys Shopping** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **Technique Extrême** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **La Boîte à Pizza** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **Kha Home Design** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **Containers du Monde** (fiche du 2026-12-05) · **entrée ajoutée**",
+        "- `2026-12-05` — **Infomaniak** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Yazio** (fiche du 2026-12-02) · **entrée ajoutée**",
+        "- `2026-12-04` — **Naolib** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Rosedeals** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Opaline Santé** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Néroliane** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Gironde Numérique** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04 (constaté)` — **Les Écologistes** (fiche du 2026-10-31) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-04 (constaté)` — **Les Écologistes** (fiche du 2026-10-31) · Description publique réécrite — texte non reproduit (empreinte b031c06582660c69 → 7b6173c981aeae25)",
+        "- `2026-12-04 (constaté)` — **FC Nantes** (fiche du 2026-12-04) · Description publique réécrite — texte non reproduit (empreinte 550b2d13db7c98c7 → 0bb6cfc8b4677cd3)",
+        "- `2026-12-04` — **APF France handicap** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **Thule** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04` — **FC Nantes** (fiche du 2026-12-04) · **entrée ajoutée**",
+        "- `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Description publique réécrite — texte non reproduit (empreinte 7f8e6e84f3075cff → e8aec0388a4d2b7f)",
+        "- `2026-12-04 (constaté)` — **Trynet** (fiche du 2026-11-15) · Description publique réécrite — texte non reproduit (empreinte 74eb84859ae4b9fd → c0f5e5bbf5bdf520)",
+        "- `2026-12-04` — **Rigpa** (fiche du 2026-12-03) · **entrée ajoutée**",
+        "- `2026-12-04` — **LovSuit** (fiche du 2026-12-03) · **entrée ajoutée**",
+        "- `2026-12-04 (constaté)` — **MaCompta.fr** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte da406ad0dad35a55 → ad8dcb8c7d1735ca)"
+      ]
+    }
+  },
+  "erreurs": [
+    "anssi_actualites: aucune entrée récupérée",
+    "cert_eu: flux non trouvé — vérifier l'URL manuellement, source à faible priorité"
+  ]
+}
