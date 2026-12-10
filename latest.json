@@ -1,16 +1,10 @@
 {
-  "genere_le": "2026-12-09T21:46:06.746270+00:00",
+  "genere_le": "2026-12-10T23:34:58.800293+00:00",
   "fenetre_jours": 3,
   "sources": {
     "cert_fr_avis": {
       "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
       "entrees": [
-        {
-          "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-          "date": "2026-12-07T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
         {
           "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
@@ -196,6 +190,60 @@
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
           "date": "2026-12-09T00:00:00+00:00",
           "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités..."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks..."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité..."
+        },
+        {
+          "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans..."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
         }
       ]
     },
@@ -209,10 +257,22 @@
           "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique..."
         },
         {
-          "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+          "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+          "date": "2026-12-09T00:00:00+00:00",
+          "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution de code..."
+        },
+        {
+          "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
           "date": "2026-12-09T00:00:00+00:00",
-          "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin Beaumont (cf...."
+          "resume": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié..."
+        },
+        {
+          "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-..."
         }
       ]
     },
@@ -231,6 +291,21 @@
     "fuites_infos": {
       "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
       "lignes_recentes": [
+        "- `2026-12-10 (constaté)` — **Snipes** (fiche du 2026-11-24) · Description publique réécrite — texte non reproduit (empreinte 9f26bce294707a91 → 52671d5fdc22724b)",
+        "- `2026-12-10 (constaté)` — **Oxatis** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1f62d8e2dbf01ee3 → 1427d067daed3bbc)",
+        "- `2026-12-10 (constaté)` — **Essilor** (fiche du 2026-11-14) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-10 (constaté)` — **Essilor** (fiche du 2026-11-14) · Description publique réécrite — texte non reproduit (empreinte 6cb2ab0b77a629f3 → f7fd187cac80edd2)",
+        "- `2026-12-10 (constaté)` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 36ad668dcff2dfdc → cbad570538917b8d)",
+        "- `2026-12-10` — **Dedoles** (fiche du 2026-11-20) · **entrée ajoutée**",
+        "- `2026-12-10` — **Aqua-Techniques** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Appart'City** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Gîtes de France Savoie** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Nestlé** (fiche du 2026-12-06) · **entrée ajoutée**",
+        "- `2026-12-10` — **Electro Dépôt** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Clermont Auvergne Métropole** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Clickoutil** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-10` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte c5bec20de21b99a3 → 8ea3104d0672ea4c)",
+        "- `2026-12-10` — **Flatchr** (fiche du 2026-11-18) · Nature des données : retiré Adresse postale",
         "- `2026-12-09` — **Decántalo** (fiche du 2026-12-09) · **entrée ajoutée**",
         "- `2026-12-09` — **HEMA** (fiche du 2026-12-01) · **entrée ajoutée**",
         "- `2026-12-09` — **Addveo** (fiche du 2026-12-09) · **entrée ajoutée**",
@@ -260,20 +335,7 @@
         "- `2026-12-07` — **Couleur Tropiques** (fiche du 2026-12-07) · **entrée ajoutée**",
         "- `2026-12-07` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · **entrée ajoutée**",
         "- `2026-12-07` — **Oxatis** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Volume concerné : (vide) → 815 000",
-        "- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Description publique réécrite — texte non reproduit (empreinte b917625d48abc1ec → ce9478693556ae61)",
-        "- `2026-12-06` — **Ma Cave à Vin** (fiche du 2026-12-06) · **entrée ajoutée**",
-        "- `2026-12-06` — **Educagri** (fiche du 2026-12-06) · **entrée ajoutée**",
-        "- `2026-12-06 (constaté)` — **WeHunt** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche WeHunt du 26 novembre 2026, publiée le 6 décembre 2026 puis retirée le jour même par choix éditorial : l'incident, annoncé par l'éditeur suédois de l'application de chasse, concerne des utilisateurs situés en Suède, en Finlande et en Norvège, sans lien établi avec la France. Rien n'y était faux ; la fiche et son article sont retirés du catalogue.)",
-        "- `2026-12-06` — **WeHunt** (fiche du 2026-11-26) · **entrée ajoutée**",
-        "- `2026-12-06` — **Avatacar** (fiche du 2026-12-06) · **entrée ajoutée**",
-        "- `2026-12-06 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 5baf0134fdb80254 → ebcb834c2057fe02)",
-        "- `2026-12-06` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f6e15baaeca980a8 → 74ce72af452eb0ae)",
-        "- `2026-12-06` — **Les Produits Naturels** (fiche du 2026-12-05) · **entrée ajoutée**",
-        "- `2026-12-06` — **D-Edge** (fiche du 2026-11-26) · **entrée ajoutée**",
-        "- `2026-12-06` — **D-Edge** (fiche du 2026-11-21) · **entrée ajoutée**",
-        "- `2026-12-06` — **123-Magnet** (fiche du 2026-12-05) · **entrée ajoutée**"
+        "- `2026-12-07` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · **entrée ajoutée**"
       ]
     }
   },
