@@ -1,106 +1,10 @@
 {
-  "genere_le": "2026-12-10T23:34:58.800293+00:00",
+  "genere_le": "2026-12-11T23:56:56.823667+00:00",
   "fenetre_jours": 3,
   "sources": {
     "cert_fr_avis": {
       "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
       "entrees": [
-        {
-          "titre": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
-          "date": "2026-12-07T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
-          "date": "2026-12-07T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
-        },
-        {
-          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-          "date": "2026-12-07T00:00:00+00:00",
-          "resume": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est..."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance."
-        },
-        {
-          "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-          "date": "2026-12-08T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF)."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS)."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-          "date": "2026-12-09T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur."
-        },
         {
           "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
@@ -222,12 +126,6 @@
           "resume": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité."
         },
         {
-          "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-          "date": "2026-12-10T00:00:00+00:00",
-          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité..."
-        },
-        {
           "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
           "date": "2026-12-10T00:00:00+00:00",
@@ -244,6 +142,102 @@
           "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
           "date": "2026-12-10T00:00:00+00:00",
           "resume": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+          "date": "2026-12-10T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité..."
+        },
+        {
+          "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS)."
+        },
+        {
+          "titre": "Vulnérabilité dans Traefik (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
+        },
+        {
+          "titre": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+          "date": "2026-12-11T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance."
         }
       ]
     },
@@ -251,22 +245,16 @@
       "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
       "entrees": [
         {
-          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-          "date": "2026-12-07T00:00:00+00:00",
-          "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique..."
-        },
-        {
           "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
           "date": "2026-12-09T00:00:00+00:00",
           "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution de code..."
         },
         {
-          "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+          "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
           "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
           "date": "2026-12-09T00:00:00+00:00",
-          "resume": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié..."
+          "resume": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des..."
         },
         {
           "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
@@ -291,6 +279,20 @@
     "fuites_infos": {
       "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
       "lignes_recentes": [
+        "- `2026-12-11 (constaté)` — **Immofacile** (fiche du 2026-06-14) · Description publique réécrite — texte non reproduit (empreinte ef08edf4ba411432 → aabdd91cf155d8c7)",
+        "- `2026-12-11 (constaté)` — **Essilor** (fiche du 2026-11-14) · Description publique réécrite — texte non reproduit (empreinte f7fd187cac80edd2 → 3a26fd0eb341bc0e)",
+        "- `2026-12-11` — **Ville de Libercourt** (fiche du 2026-09-15) · **entrée ajoutée**",
+        "- `2026-12-11 (constaté)` — **Paris Université Club** (fiche du 2026-12-11) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la notification du Paris Université Club sur l'incident de sécurité de MonClub, le logiciel de gestion de clubs sportifs qu'il utilise. D'autres clubs clients de MonClub ayant annoncé le même incident, dont La Tour d'Auvergne à Rennes, ils sont désormais regroupés le 11 décembre 2026 sur la fiche de MonClub, qui les cite nommément. Le contenu de celle-ci (notification du club à ses adhérents, catégories de données déclarées, exclusions, mesures annoncées, sources) a été reporté dans la fiche de MonClub, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une rétractation.)",
+        "- `2026-12-11` — **MonClub** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-11` — **Vestiaire Collective** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-11` — **La Malle Postale** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-11` — **Cuisine-à-Crocs** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · **ENTRÉE RETIRÉE** — motif : Information devenue inexacte (La fiche rapportait la revendication publiée le 2 décembre 2026 par le groupe N0n contre Criteo, accompagnée d'une archive de trois fichiers d'identifiants publicitaires d'appareils et de clés hachées. Le 11 décembre 2026, Criteo a démenti toute compromission de ses systèmes et toute fuite de ses données, puis a attribué les fichiers à un incident survenu chez Twine, ancien partenaire de données racheté par ID5, qui avait annoncé le 13 novembre 2026 un accès à son stockage concernant des personnes aux États-Unis et au Canada. La revendication est jugée fausse sur sa cible ; la fiche reste au catalogue professionnel.)",
+        "- `2026-12-11` — **Stuart** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-11` — **Paris Université Club** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · Description publique réécrite — texte non reproduit (empreinte 7cbea3fc044f3fae → 83362399246be5c1)",
+        "- `2026-12-11` — **Euroditel** (fiche du 2026-10-09) · **entrée ajoutée**",
+        "- `2026-12-11` — **Criteo** (fiche du 2026-12-02) · **entrée ajoutée**",
         "- `2026-12-10 (constaté)` — **Snipes** (fiche du 2026-11-24) · Description publique réécrite — texte non reproduit (empreinte 9f26bce294707a91 → 52671d5fdc22724b)",
         "- `2026-12-10 (constaté)` — **Oxatis** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1f62d8e2dbf01ee3 → 1427d067daed3bbc)",
         "- `2026-12-10 (constaté)` — **Essilor** (fiche du 2026-11-14) · Statut : Revendiquée → Confirmée",
@@ -321,21 +323,7 @@
         "- `2026-12-08 (constaté)` — **SOS Oxygène** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée",
         "- `2026-12-08 (constaté)` — **SOS Oxygène** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 808f897b6f635a13 → f27fd7a7859624f6)",
         "- `2026-12-08` — **MULA** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-08 (constaté)` — **Intelcia** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche Intelcia du 26 novembre 2026, réservée au tier professionnel le 8 décembre 2026 par choix éditorial : la revendication porte sur l'intranet du groupe au Maroc, et aucun élément ne rattache les comptes exposés à la filiale française. Rien n'y était faux ; la fiche reste au catalogue professionnel.)",
-        "- `2026-12-07 (constaté)` — **Entoria** (fiche du 2026-11-30) · Nature des données : ajouté Données professionnelles",
-        "- `2026-12-07 (constaté)` — **Alexandre de Paris** (fiche du 2026-11-25) · Nature des données : ajouté Facture, Montant",
-        "- `2026-12-07 (constaté)` — **Révision groupée** · champ « Description publique » : 62 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)",
-        "- `2026-12-07` — **Coupon Network** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **Change Vivienne** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée",
-        "- `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1e091dab637bbc3f → 76e70148c77517b0)",
-        "- `2026-12-07` — **FC Lorient** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **Mégalis Bretagne** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 74ce72af452eb0ae → 0099c26d04856b18)",
-        "- `2026-12-07` — **Couleur Tropiques** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **Oxatis** (fiche du 2026-12-07) · **entrée ajoutée**",
-        "- `2026-12-07` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · **entrée ajoutée**"
+        "- `2026-12-08 (constaté)` — **Intelcia** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche Intelcia du 26 novembre 2026, réservée au tier professionnel le 8 décembre 2026 par choix éditorial : la revendication porte sur l'intranet du groupe au Maroc, et aucun élément ne rattache les comptes exposés à la filiale française. Rien n'y était faux ; la fiche reste au catalogue professionnel.)"
       ]
     }
   },
