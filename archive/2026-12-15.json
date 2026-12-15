@@ -1,0 +1,59 @@
+{
+  "genere_le": "2026-12-15T02:49:32.463498+00:00",
+  "fenetre_jours": 3,
+  "sources": {
+    "cert_fr_avis": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "entrees": [
+        {
+          "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+          "date": "2026-12-14T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance."
+        }
+      ]
+    },
+    "cert_fr_alertes": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "entrees": []
+    },
+    "cert_fr_cti": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "entrees": []
+    },
+    "anssi_actualites": {
+      "flux_utilise": "listing HTML (repli, flux RSS indisponible)",
+      "entrees": []
+    },
+    "cert_eu": {
+      "flux_utilise": null,
+      "entrees": []
+    },
+    "fuites_infos": {
+      "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
+      "lignes_recentes": [
+        "- `2026-12-14 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 8ea3104d0672ea4c → 501611b88ce38c31)",
+        "- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Description publique réécrite — texte non reproduit (empreinte 77d9e3d485b7ad56 → 1db1a298c5f39e5a)",
+        "- `2026-12-14` — **Alltricks** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **DomiFa** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **iLovePDF** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **ALLA FRANCE** (fiche du 2026-11-20) · **entrée ajoutée**",
+        "- `2026-12-13` — **YouVape** (fiche du 2026-12-13) · **entrée ajoutée**",
+        "- `2026-12-13` — **Office de tourisme de l'Auxerrois** (fiche du 2026-12-12) · **entrée ajoutée**",
+        "- `2026-12-13` — **Coopérative U** (fiche du 2026-12-13) · **entrée ajoutée**",
+        "- `2026-12-13` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 313597a01da77d5c → 247a59b2304b4722)",
+        "- `2026-12-13` — **MonClub** (fiche du 2026-12-10) · Nature des données : ajouté Adresse postale",
+        "- `2026-12-12` — **Monta** (fiche du 2026-12-07) · **entrée ajoutée**",
+        "- `2026-12-12` — **Direction générale du Trésor** (fiche du 2026-12-12) · **entrée ajoutée**",
+        "- `2026-12-12` — **RESE** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-12` — **Charlie Crane** (fiche du 2026-12-12) · **entrée ajoutée**",
+        "- `2026-12-12` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte ebcb834c2057fe02 → 89fde05240ffe92d)"
+      ]
+    }
+  },
+  "erreurs": [
+    "anssi_actualites: aucune entrée récupérée",
+    "cert_eu: flux non trouvé — vérifier l'URL manuellement, source à faible priorité"
+  ]
+}
