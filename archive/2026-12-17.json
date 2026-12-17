@@ -1,0 +1,143 @@
+{
+  "genere_le": "2026-12-17T13:49:17.397203+00:00",
+  "fenetre_jours": 3,
+  "sources": {
+    "cert_fr_avis": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "entrees": [
+        {
+          "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+          "date": "2026-12-14T00:00:00+00:00",
+          "resume": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance."
+        },
+        {
+          "titre": "Vulnérabilité dans GitLab (15 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+          "date": "2026-12-15T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+        },
+        {
+          "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+          "date": "2026-12-16T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
+        },
+        {
+          "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+          "date": "2026-12-16T00:00:00+00:00",
+          "resume": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf...."
+        }
+      ]
+    },
+    "cert_fr_alertes": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "entrees": []
+    },
+    "cert_fr_cti": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "entrees": []
+    },
+    "anssi_actualites": {
+      "flux_utilise": "listing HTML (repli, flux RSS indisponible)",
+      "entrees": []
+    },
+    "cert_eu": {
+      "flux_utilise": null,
+      "entrees": []
+    },
+    "fuites_infos": {
+      "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
+      "lignes_recentes": [
+        "- `2026-12-17 (constaté)` — **Atida Santédiscount** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte 8b701c3cbef46894 → 6fd23e37bdb127aa)",
+        "- `2026-12-17` — **Akkodis France** (fiche du 2026-12-17) · **entrée ajoutée**",
+        "- `2026-12-17` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 127deb8f3939239a → 62b8a506fa95bf50)",
+        "- `2026-12-17` — **Stade Rennais** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-17` — **Serrures & Clefs** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Season Paris** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Oh My Cream** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Linxo** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Grappin Annat Como** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Conservatoire d'espaces naturels des Pays de la Loire** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-17` — **Carrom Online** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **CadoMaestro** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-17` — **Atida Santédiscount** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-16` — **Scalingo** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-16 (constaté)` — **Office de tourisme de l'Auxerrois** (fiche du 2026-12-12) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la notification de l'Office de tourisme de l'Auxerrois, qui annonçait le 12 décembre 2026 un incident chez le prestataire gérant sa base d'adresses électroniques, sans le nommer. Ce prestataire est rattaché, par un faisceau d'indices, à Nurtik, la plateforme de relation client de Raccourci touchée le 5 décembre 2026 : le formulaire de lettre d'information de l'office est servi par une instance de Nurtik à son nom, et son site par l'infrastructure de Raccourci. Le 16 décembre 2026, l'office est donc regroupé sur la fiche de Nurtik, qui le cite nommément avec les offices du Pays bigouden et de Bénodet. Le contenu de cette fiche (notification de l'office à ses abonnés, adresses récupérées, hameçonnage déclaré, éléments rapportés par France 3, sources) a été reporté dans la fiche de Nurtik, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une correction.)",
+        "- `2026-12-16 (constaté)` — **Nurtik** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 99659b1e6fd95a81 → 1ebee4d198aa8cf1)",
+        "- `2026-12-15` — **Piz'wich** (fiche du 2026-11-19) · **entrée ajoutée**",
+        "- `2026-12-15` — **Marbres & Design** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-15` — **CNEH** (fiche du 2026-09-30) · **entrée ajoutée**",
+        "- `2026-12-15` — **Nurtik** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-15` — **Darjeeling** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-15` — **Cdiscount** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-15 (constaté)` — **Ligue Nationale de Basket** (fiche du 2026-11-25) · Description publique réécrite — texte non reproduit (empreinte 10605102fe6a8de5 → df15eca821bafd07)",
+        "- `2026-12-15 (constaté)` — **Cotral Lab** (fiche du 2026-12-15) · Description publique réécrite — texte non reproduit (empreinte ae007844564171e4 → 06f791eda763ea86)",
+        "- `2026-12-15` — **Sensilab** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-15` — **FLOA** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-15` — **Cotral Lab** (fiche du 2026-12-15) · **entrée ajoutée**",
+        "- `2026-12-15 (constaté)` — **Éclaireuses et Éclaireurs de France (EEDF)** (fiche du 2025-03-20) · Description publique réécrite — texte non reproduit (empreinte 6522a66c97316e23 → 201d4689f7123422)",
+        "- `2026-12-15 (constaté)` — **Fédération Française de Twirling Bâton (FFTwirl)** (fiche du 2026-01-06) · Description publique réécrite — texte non reproduit (empreinte f3c4dadf6ed2b150 → 0bf3f5b3f62f76c1)",
+        "- `2026-12-15 (constaté)` — **DRON** (fiche du 2026-08-22) · Description publique réécrite — texte non reproduit (empreinte 9991eb87d2b73a89 → d667b7c8df606152)",
+        "- `2026-12-15 (constaté)` — **Betrail** (fiche du 2026-07-13) · Description publique réécrite — texte non reproduit (empreinte b193cbdd0e43569d → c1f9d8a17438d776)",
+        "- `2026-12-15 (constaté)` — **Bergerat RENT** (fiche du 2026-08-20) · Description publique réécrite — texte non reproduit (empreinte 53033b0c66bf4427 → 6e351820ee5eee44)",
+        "- `2026-12-15 (constaté)` — **AUTOSUR** (fiche du 2026-06-16) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **AUTOSUR** (fiche du 2026-06-16) · Description publique réécrite — texte non reproduit (empreinte e03c15b7f701a02f → ca52f39460219e6d)",
+        "- `2026-12-15` — **Alpine Hearing Protection** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 76abf0a66ddaca8f → 5fa9523427173d71)",
+        "- `2026-12-15 (constaté)` — **Renaissance** (fiche du 2026-10-24) · Description publique réécrite — texte non reproduit (empreinte 8841733b4c01fb22 → 5c22048d77884fbf)",
+        "- `2026-12-15 (constaté)` — **On Air Fitness** (fiche du 2026-02-18) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **On Air Fitness** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 33ec7441163742d9 → 748c9b500cca6291)",
+        "- `2026-12-15 (constaté)` — **Mégalis Bretagne** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **Mégalis Bretagne** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte a2120515c354a451 → ab4ad4bba75832ea)",
+        "- `2026-12-15 (constaté)` — **Entoria** (fiche du 2026-11-30) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **Entoria** (fiche du 2026-11-30) · Description publique réécrite — texte non reproduit (empreinte 6db7bcf643049051 → f2d612896db19811)",
+        "- `2026-12-15 (constaté)` — **Alaxione** (fiche du 2026-09-28) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15 (constaté)` — **Alaxione** (fiche du 2026-09-28) · Description publique réécrite — texte non reproduit (empreinte 66505937737a75b2 → d4b68b287fa0f77f)",
+        "- `2026-12-15 (constaté)` — **Gîtes de France** (fiche du 2026-05-17) · Description publique réécrite — texte non reproduit (empreinte 0f79e52bfb4c09ce → 122556d61d32b28d)",
+        "- `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 1f6171e7f33f0632 → f19b8e297f9ede5a)",
+        "- `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 52db61fb0f8283b5 → c8a13e8b8cd24d2a)",
+        "- `2026-12-15 (constaté)` — **Gîtes de France** (fiche du 2026-05-17) · Description publique réécrite — texte non reproduit (empreinte 71c386fb897f1254 → 0f79e52bfb4c09ce)",
+        "- `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 65fe8022174ec3d2 → 1f6171e7f33f0632)",
+        "- `2026-12-15 (constaté)` — **Aqua-Techniques** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte fd8c25074e26bb43 → 1b9d8e7434cfafc6)",
+        "- `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Nature des données : ajouté Date de naissance",
+        "- `2026-12-15 (constaté)` — **ZEB** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte b9cc2da6bd070e14 → 6158f32780122798)",
+        "- `2026-12-15 (constaté)` — **Stuart** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 4566899843748994 → 1b694d4f500c7cda)",
+        "- `2026-12-15 (constaté)` — **RESE** (fiche du 2026-12-11) · Description publique réécrite — texte non reproduit (empreinte 2ed4444895ae9771 → 1db77705b50cb9ef)",
+        "- `2026-12-15 (constaté)` — **Printemps** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte e7b18426228724bf → d09f7cb3f7bebd88)",
+        "- `2026-12-15 (constaté)` — **Monta** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 5db6856c4fd926eb → 9af9326622b2c611)",
+        "- `2026-12-15 (constaté)` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 247a59b2304b4722 → 4e219151cdea4708)",
+        "- `2026-12-15 (constaté)` — **MULA** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 18942f4003e9b33f → 6d45af5b9456cd9e)",
+        "- `2026-12-15 (constaté)` — **HEMA** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte 3af91437b814bc8d → 31c579fc1080a698)",
+        "- `2026-12-15 (constaté)` — **Gîtes de France Savoie** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 380b7ae38016677c → 2922484811739865)",
+        "- `2026-12-15 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Description publique réécrite — texte non reproduit (empreinte 84aca0e8e6ac595a → 176000947da35215)",
+        "- `2026-12-15 (constaté)` — **Euroditel** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 53d2284c99434980 → 0d01ff79f034c11b)",
+        "- `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 93bfdc6000626f96 → 65fe8022174ec3d2)",
+        "- `2026-12-15 (constaté)` — **Clermont Auvergne Métropole** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 87b4900b995e75c6 → a750662228b17f06)",
+        "- `2026-12-15 (constaté)` — **Charlie Crane** (fiche du 2026-12-12) · Description publique réécrite — texte non reproduit (empreinte d9a71d59b0382790 → f6a324a64912ce39)",
+        "- `2026-12-15 (constaté)` — **Alltricks** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 57522802138846f8 → 4ab28d3fefde0716)",
+        "- `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte eef8aed19044fe9c → 52db61fb0f8283b5)",
+        "- `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 9df8db62b7d2dc5a → 8a8b367e67b8739f)",
+        "- `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Nature des données : ajouté Données de fidélité",
+        "- `2026-12-15` — **e-Liberty** (fiche du 2026-12-09) · **entrée ajoutée**",
+        "- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Description publique réécrite — texte non reproduit (empreinte fb165151bdeb5e25 → a8508eaa6cb959a5)",
+        "- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Nature des données : ajouté Contenu de messages, Date de naissance",
+        "- `2026-12-15` — **COS Méditerranée** (fiche du 2026-11-20) · **entrée ajoutée**",
+        "- `2026-12-14 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 8ea3104d0672ea4c → 501611b88ce38c31)",
+        "- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Description publique réécrite — texte non reproduit (empreinte 77d9e3d485b7ad56 → 1db1a298c5f39e5a)",
+        "- `2026-12-14` — **Alltricks** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **DomiFa** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **iLovePDF** (fiche du 2026-12-14) · **entrée ajoutée**",
+        "- `2026-12-14` — **ALLA FRANCE** (fiche du 2026-11-20) · **entrée ajoutée**"
+      ]
+    }
+  },
+  "erreurs": [
+    "anssi_actualites: aucune entrée récupérée",
+    "cert_eu: flux non trouvé — vérifier l'URL manuellement, source à faible priorité"
+  ]
+}
