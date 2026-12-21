@@ -1,0 +1,144 @@
+{
+  "genere_le": "2026-12-21T16:18:12.906042+00:00",
+  "fenetre_jours": 3,
+  "sources": {
+    "cert_fr_avis": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "entrees": [
+        {
+          "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+          "date": "2026-12-18T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance."
+        },
+        {
+          "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+          "date": "2026-12-18T00:00:00+00:00",
+          "resume": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges."
+        }
+      ]
+    },
+    "cert_fr_alertes": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "entrees": [
+        {
+          "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+          "date": "2026-12-18T00:00:00+00:00",
+          "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile..."
+        }
+      ]
+    },
+    "cert_fr_cti": {
+      "flux_utilise": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "entrees": [
+        {
+          "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+          "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+          "date": "2026-12-21T00:00:00+00:00",
+          "resume": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de..."
+        }
+      ]
+    },
+    "anssi_actualites": {
+      "flux_utilise": "listing HTML (repli, flux RSS indisponible)",
+      "entrees": []
+    },
+    "cert_eu": {
+      "flux_utilise": null,
+      "entrees": []
+    },
+    "fuites_infos": {
+      "flux_utilise": "raw.githubusercontent.com REGISTRE.md",
+      "lignes_recentes": [
+        "- `2026-12-21` — **Charlie Hebdo** (fiche du 2026-12-21) · **entrée ajoutée**",
+        "- `2026-12-21` — **CCIJP** (fiche du 2026-12-21) · **entrée ajoutée**",
+        "- `2026-12-21` — **Auto Contrôle Savoyard** (fiche du 2026-12-20) · **entrée ajoutée**",
+        "- `2026-12-21` — **Darty** (fiche du 2026-12-21) · **entrée ajoutée**",
+        "- `2026-12-21` — **A-JUST** (fiche du 2026-12-20) · **entrée ajoutée**",
+        "- `2026-12-20` — **Pour la Science** (fiche du 2026-12-20) · **entrée ajoutée**",
+        "- `2026-12-20` — **Meet5** (fiche du 2026-12-10) · **entrée ajoutée**",
+        "- `2026-12-20 (constaté)` — **UTwin** (fiche du 2025-03-05) · Description publique réécrite — texte non reproduit (empreinte 4f4ac66694de3a34 → 7120cf6e05329193)",
+        "- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Volume concerné : (vide) → 32 873",
+        "- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 8310fa5720439b7a → 2fc5a5402500f19a)",
+        "- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Nature des données : ajouté Documents",
+        "- `2026-12-20 (constaté)` — **Relais Colis** (fiche du 2026-01-15) · Nature des données : retiré Adresse postale",
+        "- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Volume concerné : 85 000 → (vide)",
+        "- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Description publique réécrite — texte non reproduit (empreinte a8cde9d9388f82dd → 10436edb70818340)",
+        "- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Nature des données : ajouté Fiche client ; retiré IBAN, Identifiant fiscal, Montant, Nom complet, Pièce d'identité",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-29) · Description publique réécrite — texte non reproduit (empreinte 146709a99527e585 → 04817fdf94e19c0a)",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-29) · Nature des données : ajouté Adresse email, Adresse postale, Date de naissance, Identifiant de connexion, Nom complet, Numéro de téléphone",
+        "- `2026-12-20 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 501611b88ce38c31 → 6d4ee4d2276f8d95)",
+        "- `2026-12-20` — **Les Jours** (fiche du 2026-12-20) · **entrée ajoutée**",
+        "- `2026-12-20` — **Eurostar** (fiche du 2026-12-20) · **entrée ajoutée**",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-06) · Description publique réécrite — texte non reproduit (empreinte 0f12d66f0e8c4daa → 16a82df1906ff25f)",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-09-25) · Description publique réécrite — texte non reproduit (empreinte 5ce98259e2ab2532 → 9ae0edde02b87a51)",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-06) · Nature des données : ajouté Civilité, Données d'aide sociale, Données d'emploi, Identifiant interne ; retiré Adresse postale",
+        "- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-09-25) · Nature des données : retiré Adresse postale, Civilité, Nom complet",
+        "- `2026-12-20` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 8a8b367e67b8739f → 3626e449b5d4032d)",
+        "- `2026-12-20` — **Nurtik** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 1ebee4d198aa8cf1 → 2d18e68c2aee0783)",
+        "- `2026-12-20` — **Le Journal du Dimanche** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **CONSUEL** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 2d7b49a03bb812ac → 816f75cfdec2661c)",
+        "- `2026-12-19` — **Wylson et Fuchsia Paris** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Challenge Diffusion** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Bijouterie Salam** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19 (constaté)` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte c8b5ca885cc89cb7 → 96cc7ba7d0caee5a)",
+        "- `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 3c4ec5b5d231ca64 → 2d7b49a03bb812ac)",
+        "- `2026-12-19` — **Rasoir Expert** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Patagonia** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Numeripharm** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Nation Informatique** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-19` — **Mairie de Thiverval-Grignon** (fiche du 2026-05-28) · **entrée ajoutée**",
+        "- `2026-12-19` — **Lecyclo** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-19` — **Equipièce** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Cycletyres** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **C-Négoce** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Birkenstock** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19` — **Bass Boat Europe** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-19` — **E.Leclerc** (fiche du 2026-12-19) · **entrée ajoutée**",
+        "- `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Description publique réécrite — texte non reproduit (empreinte 176000947da35215 → a4fece4427bc0844)",
+        "- `2026-12-19` — **GESBAC** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte a502f68aab4b7a5d → 9bbc2d3844233b78)",
+        "- `2026-12-19` — **GESBAC** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles, SIREN, SIRET",
+        "- `2026-12-19` — **Zoomalia** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **TDAH France** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Paymium** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Passage du Désir** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Nalo** (fiche du 2026-12-11) · **entrée ajoutée**",
+        "- `2026-12-18` — **Xpollens** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Flaconi** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **IKEA** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Direction générale de la cohésion sociale** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 12057c08f2222ee3 → 3c4ec5b5d231ca64)",
+        "- `2026-12-18` — **alwaysdata** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Texinfine** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Leocare** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Le Jules Verne** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Club Med** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18 (constaté)` — **Bébé 9** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-18 (constaté)` — **Bébé 9** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 2151591f5d7d7de5 → 3e22bc8ff512584e)",
+        "- `2026-12-18` — **Cabinet d'Ophtalmologie des Jacobins** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Assurimo** (fiche du 2026-10-08) · Statut : Revendiquée → Confirmée",
+        "- `2026-12-18` — **Assurimo** (fiche du 2026-10-08) · Description publique réécrite — texte non reproduit (empreinte 1adfac82c10f06b6 → 0ab1f369aa90bb13)",
+        "- `2026-12-18` — **Ultra Premium Direct** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-18` — **Pôle Éco-conception** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-18` — **Ledger** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **GESBAC** (fiche du 2026-12-16) · **entrée ajoutée**",
+        "- `2026-12-18` — **Enseignement Catholique** (fiche du 2026-12-17) · **entrée ajoutée**",
+        "- `2026-12-18` — **Club Employés** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **CCI Paris Île-de-France** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **C&A** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **Bonsoirs** (fiche du 2026-12-18) · **entrée ajoutée**",
+        "- `2026-12-18` — **B'nai B'rith France** (fiche du 2026-12-17) · **entrée ajoutée**",
+        "- `2026-12-18` — **Atlantique Caisses Systèmes** (fiche du 2026-12-14) · **entrée ajoutée**"
+      ]
+    }
+  },
+  "erreurs": [
+    "anssi_actualites: aucune entrée récupérée",
+    "cert_eu: flux non trouvé — vérifier l'URL manuellement, source à faible priorité"
+  ]
+}
